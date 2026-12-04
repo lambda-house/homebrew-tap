@@ -1,6 +1,6 @@
 cask "agent-mcr" do
-  version "0.2.2"
-  sha256 "64aaef66f374103eb0aed79699ce28fe86f104e596028543ada8e549b31742ff"
+  version "0.2.3"
+  sha256 "0b2e262378928a2215f0b8c693d09332b78801ae88f647b48a7edde5915225cf"
 
   url "https://github.com/lambda-house/agent-mcr/releases/download/v#{version}/Agent-MCR_#{version}_aarch64.dmg"
   name "Agent MCR"
@@ -44,16 +44,11 @@ cask "agent-mcr" do
       ]
 
   caveats <<~EOS
-    Agent MCR is a preview. It is not notarized by Apple yet, so macOS
-    refuses to open it at first and may refuse again after an upgrade.
-    Open it once, then allow it in System Settings > Privacy & Security >
-    "Open Anyway" and enter your login password. Or, from a terminal:
-      xattr -dr com.apple.quarantine "#{appdir}/Agent MCR.app"
-
-    Agent MCR asks before it starts its background processes. Uninstalling
-    leaves them and their sessions running: first end your sessions and
-    choose Remove background items in Settings > Harnesses > Background
-    processes. To remove the settings and session history as well:
+    Agent MCR is a preview. It asks before it starts its background
+    processes. Uninstalling leaves them and their sessions running: first
+    end your sessions and choose Remove background items in Settings >
+    Harnesses > Background processes. To remove the settings and session
+    history as well:
       brew uninstall --zap agent-mcr
   EOS
 end
