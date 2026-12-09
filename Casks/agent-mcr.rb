@@ -1,8 +1,8 @@
 cask "agent-mcr" do
-  version "0.3.1"
-  sha256 "bfbce4b2283fca8fc258e6088a81670e3611e33d6a71709c98b8be8eefcbc13e"
+  version "0.3.2"
+  sha256 "70b605e7c276058f66215bd7a08fcf7ea62998f6c1a5b694af7a0cb6b72d451d"
 
-  url "https://github.com/lambda-house/agent-mcr/releases/download/v#{version}/Agent-MCR_#{version}_aarch64.dmg"
+  url "https://github.com/lambda-house/agent-mcr/releases/download/v#{version}/Agent-MCR_#{version}_universal.dmg"
   name "Agent MCR"
   desc "Host Claude Code and Codex sessions that keep running when the window closes"
   homepage "https://github.com/lambda-house/agent-mcr"
@@ -23,7 +23,6 @@ cask "agent-mcr" do
     end
   end
 
-  depends_on arch: :arm64
   depends_on macos: :tahoe
 
   app "Agent MCR.app"
