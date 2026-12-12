@@ -1,6 +1,6 @@
 cask "agent-mcr" do
-  version "0.3.2"
-  sha256 "70b605e7c276058f66215bd7a08fcf7ea62998f6c1a5b694af7a0cb6b72d451d"
+  version "202612.12.1"
+  sha256 "82e6c4bbfa7f7c29b8a5e5be49971f19301fde03ac838b87c1a739c5e50030f3"
 
   url "https://github.com/lambda-house/agent-mcr/releases/download/v#{version}/Agent-MCR_#{version}_universal.dmg"
   name "Agent MCR"
